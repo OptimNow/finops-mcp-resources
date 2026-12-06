@@ -435,6 +435,29 @@
     - hosted
     - optimnow
 
+- name: cf-x402-mcp
+  provider: Multi-cloud
+  repo: https://github.com/xgbtxy/cf-x402-mcp
+  homepage: https://cf-x402-mcp.yan8925298.workers.dev
+  category: pricing
+  description: "MIT-licensed Cloudflare Workers Streamable HTTP MCP server exposing llm_cost_router (official LLM API cost comparison across 12 providers, 80/20 hybrid routing savings, and free-tier matching) alongside developer utilities. Self-hostable or hosted pay-per-call via x402 ($0.01 Base USDC, free ?sample=true preview)."
+  capabilities:
+    - llm-cost-routing
+    - provider-price-comparison
+    - hybrid-routing-savings
+    - free-tier-matching
+  auth:
+    - "None for discovery/sample; x402 Base USDC per call on hosted endpoint (or self-hosted MIT)"
+  maturity: beta
+  security_notes: "Stateless Cloudflare Worker; read-only official pricing dataset; no cloud credentials or API keys required."
+  tags:
+    - finops
+    - ai-costs
+    - llm-pricing
+    - hosted
+    - remote
+    - x402
+
 # ── Workflow & Collaboration ─────────────────────────────
 
 - name: finops-tagging-mcp

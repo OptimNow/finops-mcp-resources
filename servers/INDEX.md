@@ -22,6 +22,7 @@ See [`configs/registry.yaml`](./configs/registry.yaml) for the machine-readable 
 ### Multi-cloud Cost Servers
 - **[Costory FinOps MCP](https://docs.costory.io/features/mcp)** — Hosted FinOps agent MCP: one allocated view of cloud, AI and data costs across providers (AWS, GCP, Azure, LLM APIs, data clouds), shared by your whole team with SSO; allocation from telemetry (Kubernetes, Datadog, dbt), cost-change explanations, alerts and reports from chat. Starter $300/mo, 30-day free trial
 - **[nable (finops-mcp)](https://github.com/getnable/finopsmcp)** — Local-first, open-source server for AWS, Azure, GCP and Kubernetes plus AI and SaaS spend: cost queries, anomaly detection, rightsizing, LLM token tracking by model, and propose-only remediation that opens a pull request to fix waste. Nothing leaves the machine.
+- **[cf-x402-mcp (LLM Cost Router)](https://github.com/xgbtxy/cf-x402-mcp)** — Open-source (MIT) Cloudflare Workers Streamable HTTP MCP server (`https://cf-x402-mcp.yan8925298.workers.dev/mcp`) exposing `llm_cost_router` for 12-provider official LLM API cost ranking, 80/20 hybrid routing savings, and free-tier matching; self-hostable or pay-per-call ($0.01 Base USDC via x402, free `?sample=true` preview).
 
 ### AI Cost & FinOps Knowledge Servers
 Built by OptimNow, the maintainers of this repository. All three are hosted, read-only and take no credentials.
