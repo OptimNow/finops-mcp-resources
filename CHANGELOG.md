@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [December 2026] - 2026-12-09
+
+### Added
+- **Registry check** `scripts/validate_registry.py` validates `servers/configs/registry.yaml` against `schema.json`, checks that names are unique and alphabetically sorted within each section, and that the server count quoted in `README.md` and `servers/INDEX.md` matches the registry. A GitHub Actions workflow (`.github/workflows/validate-registry.yml`) runs it on every pull request and on pushes to `main`.
+
+### Fixed
+- **`servers/configs/schema.json`** maturity enum gains `preview`, which the `arm-mcp-server` entry had been using since July. The registry now validates against its own schema.
+
+---
+
 ## [September 2026] - 2026-09-02
 
 ### Added

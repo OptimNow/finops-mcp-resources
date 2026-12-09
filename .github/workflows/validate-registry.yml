@@ -1,0 +1,26 @@
+name: Validate registry
+
+# Checks servers/configs/registry.yaml against its schema, the alphabetical
+# order of entries, and the server counts quoted in README.md and
+# servers/INDEX.md. Same check as `python scripts/validate_registry.py`.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+      - name: Validate registry
+        run: python scripts/validate_registry.py
