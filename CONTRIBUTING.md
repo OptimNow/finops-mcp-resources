@@ -12,6 +12,7 @@ Thank you for your interest in contributing to this FinOps MCP resources reposit
 - Follow the existing file structure and naming conventions
 - Use clear, descriptive commit messages
 - Keep changes focused and atomic
+- **Run the registry check** if you touch `servers/configs/registry.yaml`, `README.md` or `servers/INDEX.md`: `pip install -r scripts/requirements.txt`, then `python scripts/validate_registry.py`. The same check runs on every pull request
 
 ### 3. Test Any MCP Servers You Add
 - **Install and test** any new MCP servers you document

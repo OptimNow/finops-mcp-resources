@@ -70,7 +70,7 @@
       },
       "maturity": {
         "type": "string",
-        "enum": ["alpha", "beta", "ga", "archived"]
+        "enum": ["alpha", "beta", "preview", "ga", "archived"]
       },
       "security_notes": {
         "type": "string",
