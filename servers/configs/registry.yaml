@@ -435,6 +435,27 @@
     - hosted
     - optimnow
 
+- name: promptspend-mcp
+  provider: Other
+  repo: https://github.com/AndrewAvery7/promptspend
+  homepage: https://promptspend.com/mcp/
+  category: pricing
+  description: "PromptSpend: LLM API list prices where every price carries its vendor page and the date it was last confirmed. Price lookup (with an optional as-of date), monthly cost of a described workload on each model, and cheaper-model candidates to test."
+  capabilities:
+    - get-price
+    - estimate-cost
+    - find-cheaper
+  auth:
+    - "None (hosted streamable-HTTP endpoint at https://promptspend.dev/mcp, or npx -y @promptspend/mcp locally; no credentials either way)"
+  maturity: beta
+  security_notes: "Read-only (all three tools are annotated readOnlyHint); takes no cloud or API credentials. Each price names its source, normally the provider's own pricing page, and prices where two sources disagree are flagged as disputed rather than hidden. MIT licensed."
+  tags:
+    - finops
+    - ai-costs
+    - llm-pricing
+    - pricing
+    - hosted
+
 # ── Workflow & Collaboration ─────────────────────────────
 
 - name: finops-tagging-mcp
