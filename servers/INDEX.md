@@ -2,7 +2,7 @@
 
 **Last Updated**: September 2026
 
-A curated registry of 23 MCP servers for cloud cost optimization, FinOps automation, and AI-powered cost management across AWS, Azure, and GCP. Includes cloud provider billing servers, tagging governance tools, and workflow integrations (JIRA, Slack).
+A curated registry of 24 MCP servers for cloud cost optimization, FinOps automation, and AI-powered cost management across AWS, Azure, and GCP. Includes cloud provider billing servers, tagging governance tools, and workflow integrations (JIRA, Slack).
 
 See [`configs/registry.yaml`](./configs/registry.yaml) for the machine-readable registry.
 
@@ -24,10 +24,11 @@ See [`configs/registry.yaml`](./configs/registry.yaml) for the machine-readable 
 - **[nable (finops-mcp)](https://github.com/getnable/finopsmcp)** — Local-first, open-source server for AWS, Azure, GCP and Kubernetes plus AI and SaaS spend: cost queries, anomaly detection, rightsizing, LLM token tracking by model, and propose-only remediation that opens a pull request to fix waste. Nothing leaves the machine.
 
 ### AI Cost & FinOps Knowledge Servers
-Built by OptimNow, the maintainers of this repository. All three are hosted, read-only and take no credentials.
+The first three are built by OptimNow, the maintainers of this repository. All four are hosted, read-only and take no credentials.
 - **[Cloud FinOps MCP](https://github.com/OptimNow/cloud-finops-skills)** — FinOps knowledge for AI agents: curated references on AWS, Azure, GCP and OCI billing mechanics, commitments, allocation, AI inference economics and data platforms, plus named-pattern waste-detection playbooks with tested queries. Hosted endpoint or `pip install cloud-finops-mcp`
 - **[OptimToken MCP (AI Pricing Hub)](https://github.com/OptimNow/ai-pricing-hub-mcp)** — Live, dated LLM prices for 250+ models and compute instance rates across seven clouds: model comparison and recommendation, cost per request and per month from your token shape, cache hit rate and batch eligibility
 - **[AI ROI Calculator MCP](https://github.com/OptimNow/ai-roi-calculator-mcp)** — Business case for an LLM use case: ROI, payback, break-even volume and sensitivity analysis from live prices and a 3-layer cost model (inference, harness, business value)
+- **[PromptSpend MCP](https://github.com/AndrewAvery7/promptspend)** — LLM API list prices with the vendor page and last-confirmed date on every price: price lookup (optionally as of a past date), monthly cost of a described workload on each model, and cheaper-model candidates. Hosted at `https://promptspend.dev/mcp` or `npx -y @promptspend/mcp`
 
 ### Workflow & Collaboration
 - **[FinOps Tagging Compliance](./tagging.md)** — Tag compliance checking, drift detection, cost attribution gap analysis
