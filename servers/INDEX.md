@@ -2,7 +2,7 @@
 
 **Last Updated**: September 2026
 
-A curated registry of 24 MCP servers for cloud cost optimization, FinOps automation, and AI-powered cost management across AWS, Azure, and GCP. Includes cloud provider billing servers, tagging governance tools, and workflow integrations (JIRA, Slack).
+A curated registry of 25 MCP servers for cloud cost optimization, FinOps automation, and AI-powered cost management across AWS, Azure, and GCP. Includes cloud provider billing servers, tagging governance tools, and workflow integrations (JIRA, Slack).
 
 See [`configs/registry.yaml`](./configs/registry.yaml) for the machine-readable registry.
 
@@ -29,6 +29,10 @@ The first three are built by OptimNow, the maintainers of this repository. All f
 - **[OptimToken MCP (AI Pricing Hub)](https://github.com/OptimNow/ai-pricing-hub-mcp)** — Live, dated LLM prices for 250+ models and compute instance rates across seven clouds: model comparison and recommendation, cost per request and per month from your token shape, cache hit rate and batch eligibility
 - **[AI ROI Calculator MCP](https://github.com/OptimNow/ai-roi-calculator-mcp)** — Business case for an LLM use case: ROI, payback, break-even volume and sensitivity analysis from live prices and a 3-layer cost model (inference, harness, business value)
 - **[PromptSpend MCP](https://github.com/AndrewAvery7/promptspend)** — LLM API list prices with the vendor page and last-confirmed date on every price: price lookup (optionally as of a past date), monthly cost of a described workload on each model, and cheaper-model candidates. Hosted at `https://promptspend.dev/mcp` or `npx -y @promptspend/mcp`
+
+### AI Carbon Estimation Servers
+Submitted by the publisher, SOMA AI.
+- **[SOMA AI SAEF MCP](./soma-saef-mcp.md)** — Estimates the carbon, energy and water of AI model calls by model class and cloud region (tokens, chat messages, images, audio, video) from the SOMA AI Emission Factors dataset. Estimates, not measurements; no prices. Hosted endpoint or local `uvx`, no login. Free without a key for non-commercial use only; company use needs a commercial licence
 
 ### Workflow & Collaboration
 - **[FinOps Tagging Compliance](./tagging.md)** — Tag compliance checking, drift detection, cost attribution gap analysis

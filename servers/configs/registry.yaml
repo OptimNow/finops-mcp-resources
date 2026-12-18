@@ -355,6 +355,31 @@
     - gcp
     - ai-costs
 
+- name: soma-saef-mcp
+  provider: Other
+  repo: https://github.com/guillermollopis/soma-ai-emission-factors
+  homepage: https://somaai.earth/ai-footprint/developers
+  category: other
+  description: "Estimates the carbon, energy and water of AI model calls (tokens, chat messages, images, audio, video) by model class and cloud region, from the SOMA AI Emission Factors dataset. Estimates, not measurements; no prices. Free without a key for non-commercial use only; company use needs a commercial licence."
+  capabilities:
+    - estimate-footprint
+    - estimate-chat-usage
+    - estimate-modality
+    - lookup-model-class
+    - list-regions
+    - compare-regions
+  auth:
+    - "None for non-commercial use (hosted streamable-HTTP endpoint or local stdio, no login); commercial use needs a key sent as a Bearer token"
+  maturity: beta
+  security_notes: "Read-only (all six tools are annotated read-only); takes no cloud or billing credentials. Without a key the hosted endpoint allows 60 tool calls per hour per IP address. Data under the SOMA AI Emission Factors Data Licence 1.0 (Non-Commercial), code under PolyForm Noncommercial 1.0.0; any use by a company, including internal ESG/CSRD reporting, needs a commercial licence. Submitted by SOMA AI, the publisher."
+  tags:
+    - finops
+    - ai-costs
+    - carbon
+    - greenops
+    - scope-3
+    - hosted
+
 # ── AI Cost & FinOps Knowledge ───────────────────────────
 
 - name: ai-pricing-hub-mcp
