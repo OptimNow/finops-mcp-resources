@@ -2,7 +2,7 @@
 
 **Last Updated**: September 2026
 
-A curated registry of 24 MCP servers for cloud cost optimization, FinOps automation, and AI-powered cost management across AWS, Azure, and GCP. Includes cloud provider billing servers, tagging governance tools, and workflow integrations (JIRA, Slack).
+A curated registry of 25 MCP servers for cloud cost optimization, FinOps automation, and AI-powered cost management across AWS, Azure, and GCP. Includes cloud provider billing servers, tagging governance tools, and workflow integrations (JIRA, Slack).
 
 See [`configs/registry.yaml`](./configs/registry.yaml) for the machine-readable registry.
 
@@ -21,6 +21,7 @@ See [`configs/registry.yaml`](./configs/registry.yaml) for the machine-readable 
 
 ### Multi-cloud Cost Servers
 - **[Costory FinOps MCP](https://docs.costory.io/features/mcp)** — Hosted FinOps agent MCP: one allocated view of cloud, AI and data costs across providers (AWS, GCP, Azure, LLM APIs, data clouds), shared by your whole team with SSO; allocation from telemetry (Kubernetes, Datadog, dbt), cost-change explanations, alerts and reports from chat. Starter $300/mo, 30-day free trial
+- **[DataExit Kit (`NGrey9/dataexit-eu-act`)](https://github.com/NGrey9/dataexit-eu-act)** — Local-first, MIT-licensed EU Data Act Article 29 cloud-egress and switching-fee compliance server (zero dependencies, `BigInt` cent-exact `EUR`/`USD` math, 7-control Chapter VI scoring, and Art. 25/29 fee-waiver notices across AWS, Azure, GCP, and SaaS). Runs locally via `node src/mcp-server.ts` with no cloud credentials; optional commercial documentation packs.
 - **[nable (finops-mcp)](https://github.com/getnable/finopsmcp)** — Local-first, open-source server for AWS, Azure, GCP and Kubernetes plus AI and SaaS spend: cost queries, anomaly detection, rightsizing, LLM token tracking by model, and propose-only remediation that opens a pull request to fix waste. Nothing leaves the machine.
 
 ### AI Cost & FinOps Knowledge Servers
