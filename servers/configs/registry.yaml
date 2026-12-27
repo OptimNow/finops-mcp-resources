@@ -330,6 +330,29 @@
     - allocation
     - hosted
 
+- name: dataexit-eu-act-mcp
+  provider: Multi-cloud
+  repo: https://github.com/NGrey9/dataexit-eu-act
+  homepage: https://ngrey9.github.io/dataexit-eu-act/
+  category: governance
+  description: "Offline EU Data Act Article 29 cloud-egress and switching-fee compliance auditor: deterministic BigInt cent-exact savings math (EUR/USD), 7-control Chapter VI scoring (0-100), and Art. 25/29 fee-waiver notice generation for AWS, Azure, GCP, and SaaS contracts."
+  capabilities:
+    - audit-cloud-contract
+    - calculate-egress-savings
+    - generate-switching-notice
+  auth:
+    - "None (local stdio server on Node.js 24, zero external dependencies, no cloud credentials required)"
+  maturity: beta
+  security_notes: "Read-only offline calculation; zero runtime dependencies and zero network calls; takes no cloud or API credentials; nothing leaves the user's machine. MIT-licensed open core with optional commercial documentation packs."
+  tags:
+    - finops
+    - multi-cloud
+    - egress
+    - eu-data-act
+    - governance
+    - compliance
+    - local-first
+
 - name: nable-finops-mcp
   provider: Multi-cloud
   repo: https://github.com/getnable/finopsmcp
