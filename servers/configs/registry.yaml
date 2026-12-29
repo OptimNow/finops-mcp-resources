@@ -428,6 +428,28 @@
     - hosted
     - optimnow
 
+- name: burnclamp-mcp
+  provider: Other
+  repo: https://github.com/NGrey9/burnclamp
+  homepage: https://ngrey9.github.io/burnclamp/
+  category: governance
+  description: "Offline AI agent and MCP FinOps circuit-breaker and tools/list context-bloat X-Ray: 32-model BigInt micro-USD pricing, 5-minute prompt-cache TTL miss detection, Luhn/MOD-97 DLP redaction, and SHA-256 node:sqlite WAL audit chain."
+  capabilities:
+    - check-budget-status
+    - audit-mcp-config
+  auth:
+    - "None (local stdio server on Node.js 24, zero external dependencies, no cloud or API credentials required)"
+  maturity: beta
+  security_notes: "Read-only offline calculation and local SQLite WAL ledger inspection; zero runtime dependencies and zero outbound network calls; takes no cloud or API credentials; nothing leaves the user's machine. MIT-licensed open core with optional commercial Pro packs."
+  tags:
+    - finops
+    - ai-costs
+    - mcp-bloat
+    - llm-pricing
+    - governance
+    - circuit-breaker
+    - local-first
+
 - name: cloud-finops-mcp
   provider: Multi-cloud
   repo: https://github.com/OptimNow/cloud-finops-skills
