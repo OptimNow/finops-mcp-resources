@@ -479,6 +479,25 @@
     - pricing
     - hosted
 
+- name: reduce-ai-costs
+  provider: Other
+  repo: https://github.com/cheaper-inference/reduce-ai-costs
+  homepage: https://github.com/cheaper-inference/reduce-ai-costs/blob/main/docs/distribution.md#local-mcp-server
+  category: pricing
+  description: "Scans a local project for OpenAI and Anthropic calls and compares usage exports with Cheaper Inference rates for the same models."
+  capabilities:
+    - analyze-ai-costs
+  auth:
+    - "None (local stdio, Node.js 18.3+)"
+  maturity: ga
+  security_notes: "Read-only. The operator sets the project and optional usage file at launch. The client receives model IDs and cost summaries. By default the server fetches public prices without sending project data. Use --scan-only or --catalog FILE to work offline."
+  example_config: servers/configs/reduce-ai-costs.json
+  tags:
+    - finops
+    - ai-costs
+    - llm-pricing
+    - local
+
 # ── Workflow & Collaboration ─────────────────────────────
 
 - name: finops-tagging-mcp

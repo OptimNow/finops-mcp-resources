@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "reduce-ai-costs": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/reduce-ai-costs/mcp.mjs",
+        "--root",
+        "/absolute/path/to/app",
+        "--scan-only"
+      ]
+    }
+  }
+}
